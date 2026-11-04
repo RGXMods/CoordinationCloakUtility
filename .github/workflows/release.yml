@@ -160,13 +160,50 @@ jobs:
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
 
-      - name: 📦 Package and Release
-        uses: BigWigsMods/packager@master
-
-      - name: ℹ️ Upload Notes
+      - name: 📦 Build Package
         run: |
-          echo "CurseForge and Wago uploads are handled by BigWigsMods/packager."
-          echo "Project IDs come from X-Curse-Project-ID and X-Wago-ID in CoordinationCloakUtility.toc."
+          node tools/release/packager.mjs --toc CoordinationCloakUtility.toc --out artifacts
+
+      - name: 📝 Write Release Notes
+        run: |
+          if [[ -f docs/CHANGES.md ]]; then
+            awk '/^## /{if (started) exit; started=1} started' docs/CHANGES.md > "${RUNNER_TEMP}/release-notes.md"
+          else
+            echo "Release ${GITHUB_REF_NAME}" > "${RUNNER_TEMP}/release-notes.md"
+          fi
+
+      - name: 🚀 Publish Release
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          WAGO_API_TOKEN: ${{ vars.PUBLISH_WAGO == 'true' && secrets.WAGO_API_TOKEN || '' }}
+        run: |
+          version=$(grep -m1 '^## Version' CoordinationCloakUtility.toc | sed 's/.*: *//')
+          short="${version#v}"
+          case "$GITHUB_REF_NAME" in *-beta*|*-alpha*) rtype=beta ;; *) rtype=release ;; esac
+          node tools/release/publish-release.mjs \
+            --toc CoordinationCloakUtility.toc \
+            --archive "artifacts/CoordinationCloakUtility-v${short}.zip" \
+            --tag "${GITHUB_REF_NAME}" \
+            --release-type "$rtype" \
+            --changelog-file "${RUNNER_TEMP}/release-notes.md" \
+            --out artifacts
+
+      - name: 🌐 Publish to WoWInterface
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
+        run: |
+          version=$(grep -m1 '^## Version' CoordinationCloakUtility.toc | sed 's/.*: *//')
+          short="${version#v}"
+          node tools/release/publish-wowinterface.mjs \
+            --toc CoordinationCloakUtility.toc \
+            --archive "artifacts/CoordinationCloakUtility-v${short}.zip" \
+            --changelog-file "${RUNNER_TEMP}/release-notes.md"
+
 
       - name: 📢 Send Discord Notification
         if: success()
