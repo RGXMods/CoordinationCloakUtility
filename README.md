@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="media/ccu_logo.png" alt="Coordination Cloak Utility logo" width="320">
+<img src="media/ccu_logo.png" alt="Coordination Cloak Utility logo" width="200">
 
-# Coordination Cloak Utility
+# <span style="color:#8b0941">C</span>oordination <span style="color:#8b0941">C</span>loak <span style="color:#8b0941">U</span>tility<span style="color:#8b0941">!</span>
 
-### One-click access to World of Warcraft teleportation cloaks
+### <span style="color:#e67e23">One click from your bags to the portal</span>
 
 [![Release](https://img.shields.io/github/v/release/RGXMods/CoordinationCloakUtility?style=for-the-badge&logo=github&color=8b0941)](https://github.com/RGXMods/CoordinationCloakUtility/releases)
 [![WoW Retail](https://img.shields.io/badge/WoW-Retail-148eff?style=for-the-badge&logo=worldofwarcraft&logoColor=white)](https://worldofwarcraft.blizzard.com/)
@@ -14,186 +14,103 @@
 [![Wago](https://img.shields.io/badge/Wago-Download-b96ad9?style=flat-square)](https://addons.wago.io/addons/coordinationcloakutility)
 [![Discord](https://img.shields.io/badge/Discord-RealmGX-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/N7kdKAHVVF)
 
-**[Features](#features) | [Installation](#installation) | [Usage](#usage) | [Supported Cloaks](#supported-cloaks) | [Support](#support-and-contributing)**
+**[Features](#features) | [Installation](#installation) | [Commands](#commands) | [Supported Cloaks](#supported-cloaks) | [Compatibility](#compatibility) | [Support](#support)**
 
 </div>
 
 ---
 
-## Overview
+## <span style="color:#8b0941">What Is CCU?</span>
 
-**Coordination Cloak Utility (CCU)** automates the repetitive parts of using
-teleportation cloaks. It finds a supported cloak in your bags, equips it,
-provides a secure use button, and restores the cloak you were wearing after
-the teleport completes.
+**CCU** automates the repetitive parts of using teleportation cloaks. It
+finds a supported cloak in your bags, equips it, provides a secure use
+button, and restores the cloak you were wearing after the teleport completes.
 
 Use `/ccu` for the popup button, or click the movable minimap icon twice:
-once to prepare/equip the cloak and again to activate it. The minimap flow
-does not display the center-screen button. CCU respects combat restrictions
-and cloak cooldowns. Requires RGX-Framework v2.7.17 or newer for secure minimap
-item actions.
+once to prepare and equip the cloak, again to activate it. The minimap flow
+does not display the center-screen button.
 
-## Features
+## <span style="color:#8b0941">Features</span>
 
-- **Smart cloak detection:** Finds supported teleportation cloaks in your bags.
-- **Secure use button:** Uses the equipped back-slot cloak through a protected
-  click action.
-- **Automatic restoration:** Remembers your original back-slot item and
-  re-equips it after zoning.
-- **Combat safety:** Refuses protected gear changes while you are in combat.
-- **Cooldown awareness:** Reports cooldown state rather than trying an
-  unavailable cloak.
-- **Item selection:** Chooses among usable supported cloaks when more than one
-  is available.
-- **Movable minimap button:** First left-click prepares/equips the cloak;
-  second left-click on the same icon activates it without a popup. Left-drag
-  moves the icon, and Ctrl+Right-click hides it.
-- **Persistent settings:** Remembers minimap position, minimap visibility, and
-  welcome-message preference.
-- **Localization:** Ships translations for all 12 WoW client locales: English
-  (enUS), German (deDE), Spanish (esES and esMX), French (frFR), Italian
-  (itIT), Korean (koKR), Portuguese (ptBR and ptPT), Russian (ruRU), and
-  Simplified (zhCN) and Traditional (zhTW) Chinese.
+| | Feature | What it provides |
+|---|---|---|
+| | **Smart cloak detection** | Finds supported teleportation cloaks in your bags |
+| | **Secure use button** | Uses the equipped back-slot cloak through a protected click action |
+| | **Automatic restoration** | Remembers your original back-slot item and re-equips it after zoning |
+| | **Combat safety** | Refuses protected gear changes while you are in combat |
+| | **Cooldown awareness** | Reports cooldown state instead of trying an unavailable cloak |
+| | **Item selection** | Chooses among usable supported cloaks when more than one is available |
+| | **Minimap flow** | First click prepares the cloak, second click activates it |
+| | **Persistent settings** | Remembers minimap position, visibility, and welcome state |
+| | **Twelve client locales** | Native text for every supported WoW language, with English fallback |
 
-## Supported Cloaks
+## <span style="color:#8b0941">Commands</span>
 
-CCU recognizes these teleportation-cloak families and their supported
-variants:
+```text
+/ccu                  # Opens the cloak popup button
+/ccu welcome          # Toggles the welcome message
+/ccu icon on | off    # Shows or hides the minimap icon
+/ccu help             # Lists available commands
+```
 
-| Cloak | Faction or Source |
+Clicking the minimap icon twice performs the same prepare-and-use flow
+without opening the popup. Left-drag moves the icon; Ctrl+Right-click hides it.
+
+## <span style="color:#8b0941">Supported Cloaks</span>
+
+| Cloak | Faction or source |
 |---|---|
 | [Cloak of Coordination](https://www.wowhead.com/item=65360) | Guild |
 | [Wrap of Unity](https://www.wowhead.com/item=63206) | Alliance |
 | [Shroud of Cooperation](https://www.wowhead.com/item=63352) | Horde |
 
-The cloak's normal in-game cooldown still applies; CCU does not bypass item
-cooldowns or Blizzard's equipment restrictions.
+The cloak's normal cooldown still applies. CCU does not bypass item cooldowns
+or Blizzard's equipment restrictions.
 
-## Compatibility
+## <span style="color:#8b0941">Compatibility and Requirements</span>
 
-Coordination Cloak Utility supports **World of Warcraft Retail**. The current
-interface value is maintained in
+CCU supports **World of Warcraft Retail**. The interface value lives in
 [`CoordinationCloakUtility.toc`](CoordinationCloakUtility.toc), which is the
 source of truth as Retail clients update.
 
-CCU is not currently packaged for Classic clients.
+- [RGX-Framework](https://github.com/RGXMods/RGX-Framework) 2.7.17 or later is required for secure minimap item actions.
+- CCU is not packaged for Classic clients.
 
-### Requirements
+## <span style="color:#8b0941">Installation</span>
 
-- World of Warcraft Retail
-- [RGX-Framework](https://github.com/RGXMods/RGX-Framework) v2.7.17 or newer
-  as a required addon
-- At least one supported teleportation cloak in your bags
+1. Install CCU from [CurseForge](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility), [Wago](https://addons.wago.io/addons/coordinationcloakutility), or [GitHub Releases](https://github.com/RGXMods/CoordinationCloakUtility/releases).
+2. Install the required [RGX-Framework](https://github.com/RGXMods/RGX-Framework) dependency if your addon manager does not resolve it automatically.
+3. Launch Retail and enable both addons in the AddOns menu.
+4. Type `/ccu` with a supported cloak in your bags.
 
-## Installation
+## <span style="color:#8b0941">Configuration</span>
 
-### Addon Manager
+The minimap icon position and visibility persist between sessions, and the
+welcome message can be turned off after the first run. The popup button
+appears wherever the framework's shared dialog surface is free, so it does
+not cover your unit frames.
 
-Install CCU from
-[CurseForge](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility),
-[Wago](https://addons.wago.io/addons/coordinationcloakutility), or
-[GitHub Releases](https://github.com/RGXMods/CoordinationCloakUtility/releases).
-Ensure your addon manager also installs RGX-Framework.
+## <span style="color:#8b0941">Troubleshooting</span>
 
-The Wago project ID shipped in the addon metadata is `qGZRLqGd`.
+- **"No supported cloak"** — the cloak must be in your bags, not the bank, and must be one of the supported families.
+- **Button does nothing** — a cloak on cooldown reports its remaining time instead of casting; wait for the cooldown.
+- **Gear does not change** — protected slots cannot be swapped in combat. Leave combat and try again.
+- **Original cloak not restored** — zoning can interrupt the restore step; re-equip your cloak manually once.
 
-### Manual Installation
+## <span style="color:#8b0941">Support</span>
 
-1. Download Coordination Cloak Utility and RGX-Framework.
-2. Extract both addons into:
+- **Discord:** [RealmGX](https://discord.gg/N7kdKAHVVF)
+- **Issues and source:** [GitHub](https://github.com/RGXMods/CoordinationCloakUtility)
+- **Development:** [GitLab](https://gitlab.dicematrix.cloud/rgxmods/warcraft/CoordinationCloakUtility)
 
-   ```text
-   World of Warcraft/_retail_/Interface/AddOns/
-   ```
+## <span style="color:#8b0941">License</span>
 
-3. Confirm the folders are named `CoordinationCloakUtility` and
-   `RGX-Framework`.
-4. Restart WoW or run `/reload`, then enable both addons at character select.
-
-## Usage
-
-1. Keep a supported teleportation cloak in your bags.
-2. Left-click the minimap icon to prepare/equip an available cloak.
-3. Wait for any equipment cooldown, then left-click **that same minimap icon**
-   again to activate the cloak. No center-screen button is needed.
-4. Alternatively, type `/ccu` to prepare the cloak and click its separate
-   center-screen use button. Complete the teleport.
-5. CCU restores the previously equipped cloak after zoning.
-
-### Slash Commands
-
-| Command | Description |
-|---|---|
-| `/ccu` | Trigger cloak detection and the teleport flow |
-| `/ccu help` | Show command help |
-| `/ccu welcome` | Toggle the login welcome message |
-| `/ccu icon on` | Show the minimap button |
-| `/ccu icon off` | Hide the minimap button |
-
-### Minimap Controls
-
-| Action | Result |
-|---|---|
-| First left-click | Prepare/equip a supported teleport cloak |
-| Second left-click on the same icon | Activate the cloak without a popup |
-| Left-drag | Move the button around the minimap |
-| Ctrl+Right-click | Hide the minimap button |
-
-Use `/ccu icon on` to restore a hidden minimap button.
-
-## Troubleshooting
-
-### No Usable Cloak Is Found
-
-- Confirm a supported cloak is in your bags rather than the bank.
-- Check the item's normal cooldown.
-- Wait briefly if item information is still loading, then try `/ccu` again.
-
-### The Cloak Does Not Equip or Restore
-
-- Leave combat before starting the cloak flow; WoW blocks protected equipment
-  changes in combat.
-- Confirm the back-slot item is not locked by another pending action.
-- Run `/reload` if equipment state remains stale after another addon changes
-  gear.
-
-### The Minimap Button Is Missing
-
-- Run `/ccu icon on`.
-- Confirm both CCU and RGX-Framework are enabled.
-- Reset the UI with `/reload` after an addon update.
-
-## Support and Contributing
-
-- Use [GitHub Issues](https://github.com/RGXMods/CoordinationCloakUtility/issues)
-  for reproducible bugs and user-facing feature requests.
-- Join the [RealmGX Discord](https://discord.gg/N7kdKAHVVF) for setup help and
-  feedback.
-- Include the cloak item, cooldown state, combat state, and reproduction steps
-  in bug reports.
-- See [release history](docs/CHANGES.md) for current changes.
-
-Development is maintained in the
-[RGXMods GitLab repository](https://gitlab.dicematrix.cloud/rgxmods/warcraft/CoordinationCloakUtility),
-the source of truth for code and CI/CD. Public packages and release notes are
-published through [RGXMods GitHub Releases](https://github.com/RGXMods/CoordinationCloakUtility/releases).
-
-Personal support for the author is available through
-[GitHub Sponsors](https://github.com/sponsors/donniedice) and
-[Buy Me a Coffee](https://buymeacoffee.com/donniedice).
-
-## License
-
-Coordination Cloak Utility is available under the [MIT License](LICENSE).
+See [`LICENSE`](LICENSE).
 
 ---
 
 <div align="center">
 
-**Made by [DonnieDice](https://github.com/donniedice) for the [RealmGX](https://realmgx.com) community.**
-
-_One click, any destination._
-
-<img src="media/kiwi.gif" alt="RealmGX Kiwi" width="80">
+**Part of the [RealmGX](https://realmgx.com) community project.**
 
 </div>
