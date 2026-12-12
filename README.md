@@ -10,7 +10,7 @@
 [![WoW Retail](https://img.shields.io/badge/WoW-Retail-148eff?style=for-the-badge&logo=worldofwarcraft&logoColor=white)](https://worldofwarcraft.blizzard.com/)
 [![License](https://img.shields.io/github/license/RGXMods/CoordinationCloakUtility?style=for-the-badge&color=2dc26b)](LICENSE)
 
-[![CurseForge](https://img.shields.io/badge/CurseForge-Download-f16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/ccu-coordination-cloak-utility)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-f16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility)
 [![Wago](https://img.shields.io/badge/Wago-Download-b96ad9?style=flat-square)](https://addons.wago.io/addons/coordinationcloakutility)
 [![Discord](https://img.shields.io/badge/Discord-RealmGX-5865f2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/N7kdKAHVVF)
 
@@ -90,7 +90,7 @@ CCU is not currently packaged for Classic clients.
 ### Addon Manager
 
 Install CCU from
-[CurseForge](https://www.curseforge.com/wow/addons/ccu-coordination-cloak-utility),
+[CurseForge](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility),
 [Wago](https://addons.wago.io/addons/coordinationcloakutility), or
 [GitHub Releases](https://github.com/RGXMods/CoordinationCloakUtility/releases).
 Ensure your addon manager also installs RGX-Framework.
