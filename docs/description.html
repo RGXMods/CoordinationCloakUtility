@@ -2,111 +2,66 @@
 
 ## ![](https://github.com/RGXMods/SimpleQuestPlates/blob/main/media/kiwi.gif?raw=true) <span style="color: #8b4b5c;">R</span><span style="color: #8b4b5c;">G</span><span style="color: #8b4b5c;">X</span> <span style="color: #4ecdc4;">Mods</span> <span style="color: #3598db;">-</span> <span style="color: #8b4b5c;">R</span><span style="color: #6b8fb0;">ealm</span><span style="color: #8b4b5c;">G</span><span style="color: #8b4b5c;">X</span> <span style="color: #6b8fb0;">Community Project</span>
 
-***
+# <span style="color: #8b0941;">Two clicks from your bags to the portal.</span>
 
-## <span style="color: #8b0941;">Overview</span>
-
-**<span style="color: #8b4b5c;">R</span><span style="color: #8b4b5c;">G</span><span style="color: #8b4b5c;">X</span> <span style="color: #fff;">| </span><span style="color: #8b0941;">C</span><span style="color: #fff;">oordination </span><span style="color: #8b0941;">C</span><span style="color: #fff;">loak </span><span style="color: #8b0941;">U</span><span style="color: #fff;">tility</span><span style="color: #8b0941;">!</span>** <span style="color: #e67e23;">automates the repetitive parts of using teleportation cloaks. It finds a supported cloak in your bags, equips it, provides a secure use button, and restores the cloak you were wearing after the teleport completes.</span>
-
-<span style="color: #e67e23;">Use</span> `/ccu` <span style="color: #e67e23;">for the popup button, or click the movable minimap icon twice: once to prepare and equip the cloak, again to activate it. The minimap flow does not display the center-screen button.</span>
+<span style="color: #e67e23;">CCU finds your teleportation cloak, equips it, gives you a secure use button, and puts your original cloak back after the teleport — no more digging through bags before a raid summon.</span>
 
 ![RealmGX Kiwi](https://github.com/RGXMods/SimpleQuestPlates/blob/main/media/kiwi.gif?raw=true) **<span style="color: #2dc26b;">The Kiwi Says:</span>** <span style="color: #b96ad9;">"Cloak on, portal open. Bwwiiiee."</span>
 
 ***
 
-## <span style="color: #8b0941;">Features</span>
+## <span style="color: #8b0941;">Why players install it</span>
 
-<span style="color: #2dc26b;"><strong>Smart Cloak Detection</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Finds supported teleportation cloaks in your bags.</span>
+- **<span style="color: #8b0941;">No bag digging</span>** — a supported cloak in your bags is found and equipped for you.
+- **<span style="color: #2dc26b;">Nothing left behind</span>** — your original back-slot item returns after the teleport.
+- **<span style="color: #4ecdc4;">Secure by design</span>** — the use button is a protected action, and combat blocks gear swaps instead of forcing them.
+- **<span style="color: #b96ad9;">Honest feedback</span>** — cooldowns and missing cloaks are reported instead of silently failing.
 
-<span style="color: #4ecdc4;"><strong>Secure Use Button</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Uses the equipped back-slot cloak through a protected click action.</span>
+## <span style="color: #8b0941;">What you get</span>
 
-<span style="color: #b96ad9;"><strong>Automatic Restoration</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Remembers your original back-slot item and re-equips it after zoning.</span>
+<span style="color: #e67e23;"><strong>Supported cloaks</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Cloak of Coordination, Wrap of Unity, and Shroud of Cooperation.</span>
 
-<span style="color: #ff6b6b;"><strong>Combat Safety</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Refuses protected gear changes while you are in combat.</span>
+<span style="color: #e67e23;"><strong>Minimap flow</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">first click prepares, second click activates.</span>
 
-<span style="color: #FFD700;"><strong>Cooldown Awareness</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Reports cooldown state instead of trying an unavailable cloak.</span>
+<span style="color: #e67e23;"><strong>Twelve languages</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">native text with English fallback.</span>
 
-<span style="color: #58be81;"><strong>Item Selection</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Chooses among usable supported cloaks when more than one is available.</span>
+## <span style="color: #8b0941;">Works with your setup</span>
 
-<span style="color: #05dffa;"><strong>Minimap Flow</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">First click prepares the cloak, second click activates it.</span>
-
-<span style="color: #e67e23;"><strong>Persistent Settings</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Remembers minimap position, visibility, and welcome state.</span>
-
-<span style="color: #2dc26b;"><strong>Twelve Client Locales</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">Native text for every supported WoW language, with English fallback.</span>
-
-***
-
-## <span style="color: #8b0941;">Slash Commands</span>
-
-<span style="color: #e67e23;">The addon can be managed using the following slash commands</span><span style="color: #3598db;">:</span>
-
-<div style="background-color: #0d1117; color: #58a6ff; font-family: 'Consolas', 'Monaco', monospace; border: 1px solid #30363d;">/ccu                  # Opens the cloak popup button<br>/ccu welcome          # Toggles the welcome message<br>/ccu icon on | off    # Shows or hides the minimap icon<br>/ccu help             # Lists available commands</div>
-
-<span style="color: #e67e23;">Clicking the minimap icon twice performs the same prepare-and-use flow without opening the popup. Left-drag moves the icon; Ctrl+Right-click hides it.</span>
+<span style="color: #2dc26b;"><strong>Retail</strong></span> <span style="color: #3598db;">|</span> <span style="color: #e67e23;">requires</span> [<span style="color: #4ecdc4;">RGX-Framework</span>](https://www.curseforge.com/wow/addons/rgx-framework) <span style="color: #e67e23;">2.7.17 or later. Not packaged for Classic clients.</span>
 
 ***
 
-## <span style="color: #8b0941;">Supported Cloaks</span>
+## <span style="color: #8b0941;">Get CCU</span>
 
-| Cloak | Faction or source |
-|---|---|
-| [Cloak of Coordination](https://www.wowhead.com/item=65360) | Guild |
-| [Wrap of Unity](https://www.wowhead.com/item=63206) | Alliance |
-| [Shroud of Cooperation](https://www.wowhead.com/item=63352) | Horde |
+<span style="color: #e67e23;">Install with your addon manager and you are done — the Framework dependency resolves automatically.</span>
 
-<span style="color: #e67e23;">The cloak's normal cooldown still applies. CCU does not bypass item cooldowns or Blizzard's equipment restrictions.</span>
+- [<span style="color: #4ecdc4;">Download on CurseForge</span>](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility)
+- [<span style="color: #b96ad9;">Download on Wago</span>](https://addons.wago.io/addons/coordinationcloakutility)
+- [<span style="color: #24292e;">GitHub releases and full documentation</span>](https://github.com/RGXMods/CoordinationCloakUtility)
 
-***
-
-## <span style="color: #8b0941;">Compatibility</span>
-
-<span style="color: #2dc26b;"><strong>Retail</strong></span> <span style="color: #3598db;">|</span> <span style="color: #2dc26b;">Fully Supported. The interface value is maintained in the addon's TOC.</span>
-
-**<span style="color: #ff6b6b;">Required Dependency</span><span style="color: #3598db;">:</span>** <span style="color: #e67e23;">[RGX-Framework](https://www.curseforge.com/wow/addons/rgx-framework) 2.7.17 or later is required for secure minimap item actions. CCU is not packaged for Classic clients.</span>
+**<span style="color: #2dc26b;">Questions or feedback?</span>** <span style="color: #e67e23;">Join the</span> [<span style="color: #4ecdc4;">RealmGX Discord</span>](https://discord.gg/N7kdKAHVVF) <span style="color: #e67e23;">— commands and configuration details live in the GitHub README.</span>
 
 ***
 
-## <span style="color: #8b0941;">Installation</span>
+## <span style="color: #FFD700;">Support the project</span>
 
-1.  **<span style="color: #2dc26b;">Download</span>** <span style="color: #e67e23;">from your preferred platform</span><span style="color: #3598db;">:</span>
-    *   [<span style="color: #4ecdc4;">CurseForge</span>](https://www.curseforge.com/wow/addons/rgx-coordination-cloak-utility)
-    *   [<span style="color: #24292e;">GitHub</span>](https://github.com/RGXMods/CoordinationCloakUtility/releases)
-    *   [<span style="color: #b96ad9;">Wago.io</span>](https://addons.wago.io/addons/coordinationcloakutility)
-2.  **<span style="color: #4ecdc4;">Extract</span>** <span style="color: #e67e23;">to your</span> <span style="color: #06c;">WoW</span> `Interface/AddOns` <span style="color: #e67e23;">directory.</span>
-3.  **<span style="color: #b96ad9;">Restart</span>** <span style="color: #06c;">WoW</span> <span style="color: #e67e23;">and enable both addons in the AddOns menu.</span>
-4.  **<span style="color: #58be81;">Use</span>** `/ccu` <span style="color: #e67e23;">with a supported cloak in your bags.</span>
+<span style="color: #e67e23;">RGX Mods is free, open source, and updated in the open. If CCU earns a place in your UI:</span>
 
-***
+- [<span style="color: #FFD700;">Buy Me a Coffee</span>](https://www.buymeacoffee.com/donniedice)
+- [<span style="color: #2dc26b;">Cash App</span>](https://bit.ly/3fyxxSU)
+- [<span style="color: #b96ad9;">GitHub Sponsors</span>](https://github.com/sponsors/donniedice)
 
-## <span style="color: #8b0941;">Configuration</span>
+## <span style="color: #4ecdc4;">More from RGX Mods</span>
 
-<span style="color: #e67e23;">The minimap icon position and visibility persist between sessions, and the welcome message can be turned off after the first run. The popup button appears wherever the framework's shared dialog surface is free, so it does not cover your unit frames.</span>
-
-***
-
-## <span style="color: #8b0941;">Troubleshooting</span>
-
-<span style="color: #ff6b6b;"><strong>"No supported cloak"</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">the cloak must be in your bags, not the bank, and must be one of the supported families.</span>
-
-<span style="color: #4ecdc4;"><strong>Button does nothing</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">a cloak on cooldown reports its remaining time instead of casting; wait for the cooldown.</span>
-
-<span style="color: #b96ad9;"><strong>Gear does not change</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">protected slots cannot be swapped in combat. Leave combat and try again.</span>
-
-<span style="color: #ff6b6b;"><strong>Original cloak not restored</strong></span> <span style="color: #3598db;">-</span> <span style="color: #e67e23;">zoning can interrupt the restore step; re-equip your cloak manually once.</span>
-
-***
-
-## <span style="color: #8b0941;">Support</span>
-
-<span style="color: #e67e23;">Join the</span> [<span style="color: #4ecdc4;">RealmGX Discord</span>](https://discord.gg/N7kdKAHVVF) <span style="color: #e67e23;">for support, or open an issue on</span> [<span style="color: #24292e;">GitHub</span>](https://github.com/RGXMods/CoordinationCloakUtility)<span style="color: #e67e23;">.</span>
+- [<span style="color: #4ecdc4;">RealmGX community</span>](https://realmgx.com)
+- [<span style="color: #4ecdc4;">RGX Mods project site</span>](https://mods.realmgx.com)
+- [<span style="color: #ff6b6b;">All addons on GitHub</span>](https://github.com/RGXMods)
 
 ***
 
 ## <span style="color: #8b0941;">License</span>
 
 <span style="color: #e67e23;">See the repository</span> [<span style="color: #24292e;">LICENSE</span>](https://github.com/RGXMods/CoordinationCloakUtility/blob/main/LICENSE)<span style="color: #e67e23;">.</span>
-
-***
 
 ## <span style="color: #4ecdc4;">Thank you for choosing </span><span style="color: #8b4b5c;">R</span><span style="color: #8b4b5c;">G</span><span style="color: #8b4b5c;">X</span><span style="color: #4ecdc4;"> Mods! </span>
 
